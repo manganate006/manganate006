@@ -1,20 +1,28 @@
 ### Hi there 👋
 
-**Building open-source, self-hosted tools & MCP servers.**
+**I build open-source, self-hosted tools and MCP servers for Claude.**
 
-🇫🇷 *Je construis des outils open source auto-hébergés : comptabilité LMNP, serveurs MCP pour Claude, domotique locale.*
+🇫🇷 *Je construis des outils open source auto-hébergés : comptabilité LMNP, serveurs MCP pour Claude, domotique locale. Tout tourne chez moi sur un cluster Proxmox.*
 
 ---
 
-#### 🚀 Projects
+#### 🚀 Apps
 
 | Project | Description | Stack |
 |---|---|---|
-| **[openlmnp](https://github.com/manganate006/openlmnp)** ⭐ | Comptabilité LMNP open source — amortissements par composant, liasse fiscale, FEC. *French LMNP accounting, self-hosted.* | Laravel · Filament |
-| **[playwright-spa-mcp](https://github.com/manganate006/playwright-spa-mcp)** | 🎭 Playwright MCP with persistent sessions, React/Vue/Angular SPA support, 143+ devices | Node.js |
-| **[quand-partir-mcp](https://github.com/manganate006/quand-partir-mcp)** | Best-travel-season MCP — climate averages, sea temperature, UV, daylight for any destination | MCP |
-| **[google-flights-mcp](https://github.com/manganate006/google-flights-mcp)** | Google Flights search MCP — fast-flights v3, no API key needed | Python |
-| **[zendure-cloud-disconnect](https://github.com/manganate006/zendure-cloud-disconnect)** | Disconnect Zendure SolarFlow from the cloud → local MQTT, over Bluetooth LE | Kotlin |
+| **[openlmnp](https://github.com/manganate006/openlmnp)** ⭐ | Comptabilité LMNP open source — amortissements par composant, liasse fiscale, FEC. *Self-hosted French LMNP accounting.* | Laravel · Filament |
+| **[zendure-cloud-disconnect](https://github.com/manganate006/zendure-cloud-disconnect)** | Disconnect Zendure SolarFlow from the cloud → your local MQTT broker, over Bluetooth LE | Kotlin · Android |
+
+#### 🤖 MCP servers for Claude
+
+| Server | What it lets your assistant do |
+|---|---|
+| **[playwright-spa-mcp](https://github.com/manganate006/playwright-spa-mcp)** | Drive a browser built for SPAs — persistent sessions, React/Vue/Angular, 143+ devices |
+| **[mailu-mcp](https://github.com/manganate006/mailu-mcp)** | Administer a Mailu mail server — domains, mailboxes, aliases |
+| **[homeexchange-mcp](https://github.com/manganate006/homeexchange-mcp)** | Browse HomeExchange, manage your calendar, message members |
+| **[peoplelikeus-mcp](https://github.com/manganate006/peoplelikeus-mcp)** | PeopleLikeUs home exchange — search, messaging, exchanges |
+| **[google-flights-mcp](https://github.com/manganate006/google-flights-mcp)** | Search Google Flights — real-time prices, no API key |
+| **[quand-partir-mcp](https://github.com/manganate006/quand-partir-mcp)** | Best-travel-season climate data for any destination |
 
 #### 🛠️ Stack
 
